@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.local
+.env.*
+.DS_Store
+
+# Frontend
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.vercel/
+
+# Backend
+backend/node_modules/
